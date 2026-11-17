@@ -1,0 +1,41 @@
+Loading NT-v2
+A new version of the following files was downloaded from https://huggingface.co/InstaDeepAI/nucleotide-transformer-v2-50m-multi-species:
+- esm_config.py
+. Make sure to double-check they do not contain any added malicious code. To avoid downloading new versions of the code file, you can pin a revision.
+A new version of the following files was downloaded from https://huggingface.co/InstaDeepAI/nucleotide-transformer-v2-50m-multi-species:
+- modeling_esm.py
+. Make sure to double-check they do not contain any added malicious code. To avoid downloading new versions of the code file, you can pin a revision.
+Loaded 55904972
+NT 16 / 8000 seconds 0.5
+NT 272 / 8000 seconds 8.1
+NT 528 / 8000 seconds 14.9
+NT 784 / 8000 seconds 22.0
+NT 1040 / 8000 seconds 29.2
+NT 1296 / 8000 seconds 36.4
+NT 1552 / 8000 seconds 42.6
+NT 1808 / 8000 seconds 49.2
+NT 2064 / 8000 seconds 56.3
+NT 2320 / 8000 seconds 63.8
+NT 2576 / 8000 seconds 71.4
+NT 2832 / 8000 seconds 78.9
+NT 3088 / 8000 seconds 86.0
+NT 3344 / 8000 seconds 91.3
+NT 3600 / 8000 seconds 98.5
+NT 3856 / 8000 seconds 105.4
+NT 4112 / 8000 seconds 113.0
+NT 4368 / 8000 seconds 120.1
+NT 4624 / 8000 seconds 127.0
+NT 4880 / 8000 seconds 133.8
+NT 5136 / 8000 seconds 141.0
+NT 5392 / 8000 seconds 148.6
+NT 5648 / 8000 seconds 155.9
+NT 5904 / 8000 seconds 164.2
+NT 6160 / 8000 seconds 172.1
+NT 6416 / 8000 seconds 180.4
+NT 6672 / 8000 seconds 188.3
+NT 6928 / 8000 seconds 197.0
+NT 7184 / 8000 seconds 205.4
+NT 7440 / 8000 seconds 213.6
+NT 7696 / 8000 seconds 221.5
+NT 7952 / 8000 seconds 229.9
+{'model': 'NT-v2-50m+LR', 'params': 55904972, 'seconds': 231.3, 'auroc': 0.9058025348297214, 'mcc': 0.6788690778906182, 'f1': 0.8459704339532665, 'accuracy': 0.8385, 'n_train': 6000, 'n_test': 2000, 'note': 'frozen mean pooling incl. special tokens; extraction time excludes loading/head fitting'}

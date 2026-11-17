@@ -1,0 +1,51 @@
+Loading DNABERT-2
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/184 [00:00<?, ?it/s]Loading weights: 100%|██████████| 184/184 [00:00<00:00, 2671.68it/s]
+[transformers] [1mDnaBert2Model LOAD REPORT[0m from: multimolecule/dnabert2
+Key                                 | Status     | 
+------------------------------------+------------+-
+lm_head.transform.dense.weight      | UNEXPECTED | 
+lm_head.transform.layer_norm.bias   | UNEXPECTED | 
+lm_head.bias                        | UNEXPECTED | 
+lm_head.transform.dense.bias        | UNEXPECTED | 
+lm_head.transform.layer_norm.weight | UNEXPECTED | 
+pooler.dense.weight                 | MISSING    | 
+pooler.dense.bias                   | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+Loaded 117068544
+DNABERT2 16 / 8000 seconds 1.2
+DNABERT2 272 / 8000 seconds 16.6
+DNABERT2 528 / 8000 seconds 31.6
+DNABERT2 784 / 8000 seconds 47.1
+DNABERT2 1040 / 8000 seconds 70.8
+DNABERT2 1296 / 8000 seconds 85.7
+DNABERT2 1552 / 8000 seconds 102.0
+DNABERT2 1808 / 8000 seconds 116.8
+DNABERT2 2064 / 8000 seconds 132.7
+DNABERT2 2320 / 8000 seconds 142.7
+DNABERT2 2576 / 8000 seconds 152.7
+DNABERT2 2832 / 8000 seconds 165.5
+DNABERT2 3088 / 8000 seconds 181.7
+DNABERT2 3344 / 8000 seconds 198.9
+DNABERT2 3600 / 8000 seconds 212.9
+DNABERT2 3856 / 8000 seconds 228.4
+DNABERT2 4112 / 8000 seconds 243.7
+DNABERT2 4368 / 8000 seconds 260.2
+DNABERT2 4624 / 8000 seconds 275.3
+DNABERT2 4880 / 8000 seconds 290.2
+DNABERT2 5136 / 8000 seconds 304.4
+DNABERT2 5392 / 8000 seconds 316.1
+DNABERT2 5648 / 8000 seconds 326.6
+DNABERT2 5904 / 8000 seconds 337.8
+DNABERT2 6160 / 8000 seconds 348.1
+DNABERT2 6416 / 8000 seconds 358.0
+DNABERT2 6672 / 8000 seconds 368.1
+DNABERT2 6928 / 8000 seconds 378.2
+DNABERT2 7184 / 8000 seconds 388.8
+DNABERT2 7440 / 8000 seconds 399.6
+DNABERT2 7696 / 8000 seconds 416.4
+DNABERT2 7952 / 8000 seconds 431.7
+{'model': 'DNABERT-2-117M+LR', 'params': 117068544, 'seconds': 434.6, 'auroc': 0.9034553582946336, 'mcc': 0.681556455006705, 'f1': 0.8463379607467688, 'accuracy': 0.8395, 'n_train': 6000, 'n_test': 2000, 'note': 'frozen mean pooling incl. special tokens; extraction time excludes loading/head fitting'}
